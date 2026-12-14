@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">COKINGDING · Game Development</title>
+  <desc id="desc">LYB. Build. Play. Iterate. A mint and violet tactical game board on a dark navy background.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0D1424"/><stop offset="1" stop-color="#151C30"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="translate(974 165) rotate(90) scale(230 300)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#69E8BE" stop-opacity=".10"/><stop offset="1" stop-color="#69E8BE" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#6B7C98" opacity=".18"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="1198" height="338" rx="22" fill="url(#bg)" stroke="#2B364C" stroke-width="2"/>
+  <rect x="710" y="2" width="488" height="336" rx="22" fill="url(#glow)"/>
+  <rect x="744" y="25" width="414" height="288" fill="url(#dots)"/>
+  <path d="M49 43H59V53H49V43Z" fill="#74E9BF"/>
+  <text x="73" y="53" fill="#A9B7CE" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" letter-spacing="3">LYB / GAME DEVELOPMENT</text>
+  <text x="47" y="149" fill="#F3F7FF" font-family="Segoe UI,Arial,sans-serif" font-size="70" font-weight="750" letter-spacing="-2">COKINGDING</text>
+  <text x="50" y="196" fill="#74E9BF" font-family="Consolas,monospace" font-size="20" letter-spacing="4">BUILD. PLAY. ITERATE.</text>
+  <rect x="50" y="246" width="114" height="35" rx="8" fill="#192C30" stroke="#31574E"/>
+  <text x="107" y="269" fill="#A9F3D9" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="600" text-anchor="middle">UNITY 6</text>
+  <rect x="176" y="246" width="66" height="35" rx="8" fill="#25263F" stroke="#484567"/>
+  <text x="209" y="269" fill="#C7C0FA" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="600" text-anchor="middle">C#</text>
+  <path d="M758 59H733V83M1138 256V280H1114" stroke="#53637C" stroke-width="2"/>
+  <g stroke="#3A4A62" stroke-width="1.3" stroke-linejoin="round">
+    <path d="M790 174L950 94L1110 174L950 254Z" fill="#111D2D"/>
+    <path d="M790 174V190L950 270L1110 190V174L950 254Z" fill="#0B1422"/>
+    <path d="M830 154L990 234M870 134L1030 214M910 114L1070 194M830 194L990 114M870 214L1030 134M910 234L1070 154"/>
+    <path d="M870 174L910 154L950 174L910 194Z" fill="#1C3D3C" stroke="#5EBBA4"/>
+    <path d="M990 154L1030 134L1070 154L1030 174Z" fill="#2D294C" stroke="#8F81C6"/>
+  </g>
+  <path d="M830 174L870 194L950 154L990 174L1030 154" stroke="#74E9BF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 7"/>
+  <circle cx="830" cy="174" r="5" fill="#74E9BF"/>
+  <circle cx="990" cy="174" r="5" fill="#74E9BF"/>
+  <g stroke="#A4F3D7" stroke-width="1.7" stroke-linejoin="round">
+    <path d="M885 149L910 137L935 149L910 162Z" fill="#275B50"/>
+    <path d="M885 149V170L910 183V162Z" fill="#173B37"/>
+    <path d="M910 162L935 149V170L910 183Z" fill="#215046"/>
+    <path d="M899 138V121L910 115L921 121V138L910 144Z" fill="#3B7462"/>
+    <path d="M910 115L933 104L943 109L921 121Z" fill="#74E9BF"/>
+    <path d="M921 121L943 109V118L921 129Z" fill="#2D5A4F"/>
+  </g>
+  <g stroke="#B8A9F1" stroke-width="1.5" stroke-linejoin="round">
+    <path d="M1017 137L1030 130L1043 137L1030 144Z" fill="#78649C"/>
+    <path d="M1017 137V152L1030 159V144Z" fill="#342D4F"/>
+    <path d="M1030 144L1043 137V152L1030 159Z" fill="#493B69"/>
+  </g>
+  <path d="M1090 82V96M1083 89H1097M787 242V252M782 247H792" stroke="#74E9BF" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+  <text x="948" y="306" text-anchor="middle" fill="#7F91AA" font-family="Consolas,monospace" font-size="12" letter-spacing="2">CODE → BUILD → PLAY</text>
+</svg>
