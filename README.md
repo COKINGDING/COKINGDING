@@ -35,14 +35,7 @@
 
 `Unity 6` &nbsp; `C#` &nbsp; `2D` &nbsp; `Tower Defense`
 
-**주요 기여**
 
-- **Player / UI** — 전투·성장 시스템, 무기고와 HUD 개선 ([#777](https://github.com/Team-HJD-21/unity-6-the-developer/pull/777))
-- **Ally AI** — 교전·후퇴·포탑 수리 행동 프로토타입 ([#788](https://github.com/Team-HJD-21/unity-6-the-developer/pull/788))
-
-[소스 코드 ↗](https://github.com/Team-HJD-21/unity-6-the-developer) &nbsp;·&nbsp;
-[개발 문서 ↗](https://github.com/Team-HJD-21/unity-6-the-developer/blob/main/Docs/README.md) &nbsp;·&nbsp;
-[2024 플레이 영상 ↗](https://youtu.be/QjagIWVZMQg)
 
 <br />
 
